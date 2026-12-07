@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Results on the Tulu code-mixed sentiment test set. Transformers: mean$\pm$std over 3 seeds. Macro-F1 over the 5 test classes.}
+\label{tab:tulu}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llccc}
+\hline
+\textbf{Setting} & \textbf{Model} & \textbf{Acc} & \textbf{W-F1} & \textbf{Macro-F1}\\
+\hline
+Tulu (classical) & TF-IDF + Logistic Regression & 0.8375 & 0.8268 & 0.5402\\
+Tulu (classical) & TF-IDF + Linear SVM & 0.8375 & 0.8204 & 0.4898\\
+Tulu (classical) & TF-IDF + Multinomial NB & 0.8031 & 0.7803 & 0.3748\\
+Tulu fine-tune & IndicBERT-v2 & 0.8470$\pm$0.010 & 0.8405$\pm$0.008 & 0.5771$\pm$0.024\\
+Tulu fine-tune & XLM-R & 0.8292$\pm$0.012 & 0.8217$\pm$0.018 & 0.5047$\pm$0.046\\
+Tulu fine-tune & mBERT & 0.8298$\pm$0.003 & 0.8198$\pm$0.007 & 0.5036$\pm$0.017\\
+Tulu fine-tune & MuRIL & 0.8133$\pm$0.031 & 0.7653$\pm$0.060 & 0.3946$\pm$0.075\\
+Zero-shot (Kannada) & IndicBERT-v2 & 0.5137$\pm$0.018 & 0.5943$\pm$0.015 & 0.2851$\pm$0.019\\
+Zero-shot (Kannada) & XLM-R & 0.4888$\pm$0.014 & 0.5771$\pm$0.011 & 0.2731$\pm$0.001\\
+Zero-shot (Kannada) & TF-IDF + Linear SVM & 0.3824 & 0.4746 & 0.2160\\
+Kannada$\rightarrow$Tulu & XLM-R & 0.8266$\pm$0.013 & 0.8268$\pm$0.012 & 0.5449$\pm$0.039\\
+Kannada$\rightarrow$Tulu & IndicBERT-v2 & 0.8337$\pm$0.009 & 0.8294$\pm$0.006 & 0.5360$\pm$0.008\\
+\hline
+\end{tabular}}
+\end{table}

@@ -1,0 +1,9 @@
+Model,acc,w_f1,macro_f1,mcnemar_p_vs_svm,delta_macro_lo,delta_macro_hi
+Tulu fine-tune: IndicBERT-v2 (ens. 3),0.8528,0.847,0.5769,0.3663,0.0031,0.1679
+Kannada→Tulu: XLM-R (ens. 3),0.8451,0.8435,0.559,0.7202,-0.0044,0.1434
+Tulu fine-tune: XLM-R (ens. 3),0.8413,0.837,0.5424,0.9007,-0.0294,0.1342
+Kannada→Tulu: IndicBERT-v2 (ens. 3),0.8451,0.8408,0.5422,0.708,-0.0146,0.1246
+Tulu fine-tune: mBERT (ens. 3),0.8509,0.8379,0.5148,0.427,-0.032,0.0804
+Tulu fine-tune: MuRIL (ens. 3),0.8298,0.798,0.4588,0.6778,-0.0945,0.0345
+Zero-shot (Kannada): XLM-R (ens. 3),0.4952,0.5862,0.2918,0.0,-0.2729,-0.1233
+Zero-shot (Kannada): IndicBERT-v2 (ens. 3),0.5105,0.5921,0.269,0.0,-0.2875,-0.1489
